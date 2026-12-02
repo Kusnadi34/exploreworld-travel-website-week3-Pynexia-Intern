@@ -8,7 +8,7 @@ import App from './App.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ThemeProvider>
-      <BrowserRouter basename="/exploreworld-travel-website">
+      <BrowserRouter basename="/exploreworld-travel-website-week3-Pynexia-Intern">
         <App />
       </BrowserRouter>
     </ThemeProvider>
